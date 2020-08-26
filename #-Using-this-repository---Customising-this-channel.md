@@ -116,11 +116,11 @@ And you're done! Having replaced all these files and updating your feed, re-zip 
 
 ### Features that can be customised currently
 
-The channel content and descriptions ([how?](https://github.com/Keepingshtum/CP2/blob/master/README.md#part-one-customising-the-feed))
+The channel content and descriptions ([how?](https://github.com/Keepingshtum/CP2/wiki/%23-Using-this-repository---Customising-this-channel#part-one-customising-the-feed))
 
-The channel icons/ overhang ([how?](https://github.com/Keepingshtum/CP2/blob/master/README.md#part-two-configuring-channel-logos-and-theming))
+The channel icons/ overhang ([how?](https://github.com/Keepingshtum/CP2/wiki/%23-Using-this-repository---Customising-this-channel#part-two-configuring-channel-logos-and-theming))
 
-The order of how content shows up ([how?](https://github.com/Keepingshtum/CP2/blob/master/README.md))
+The order of how content shows up (coming soon)
 
 The layout of some elements on the details screen. (how? Coming soon)
 
