@@ -1,6 +1,6 @@
 This page details all the things you need to change/update to use the channel.
 
-- The Channel manifest: Title
+# The Channel manifest: Title
 
 You will have to update the "title=CC-GSOC20" field to whatever you want to name your channel to make it show up correctly in the Roku Store Page.
 
