@@ -1,0 +1,1 @@
+List features that ran into blockers here, and solutions already tried to prevent time wastage
