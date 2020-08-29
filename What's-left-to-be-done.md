@@ -12,11 +12,11 @@ Approaches I have tried:
 
 - Tweaking the Trickplaybar fields (current approach, using a 9 patch png file)
 
-- Manually walking through debugger to select fields to try and change the trickplay bar attributes (very risky, as noted by a Roku Dev forums member)
+- Manually walking through the debugger to select fields to try and change the trick-play bar attributes (very risky, as noted by a Roku Dev forums member)
 
 Additional things to keep in mind when implementing:
 
-Roku Certification specifies that some sort of trickplay feedback must be provided to user on fast-forward or rewind; what this means is the progress bar should update accordingly on fast forward, not stay frozen and update at resuming playback. If not, AT LEAST there needs to be a BIF Trick play animation (ala Youtube Scrubbing)
+Roku Certification specifies that some sort of trick-play feedback must be provided to the user on fast-forward or rewind; what this means is the progress bar should update accordingly on fast forward, not stay frozen and update at resuming playback. If not, AT LEAST there needs to be a BIF Trick play animation (ala Youtube Scrubbing)
 
 ### 2. Subtitles and Trickplay BIF files support
 
@@ -29,8 +29,8 @@ I have left the Subtitles handling code and .srt file in the feeds for further i
 ### 3. Watchlist features
 
 Why this didn't happen yet:
-Spent a significant amount of time to only realise that it's better to use an external service for watchlist. A quick rundown of why:
-- You can track users cross platform, not restricted to the Roku account
+Spent a significant amount of time to only realise that it's better to use an external service for the watchlist. A quick rundown of why:
+- You can track users cross-platform, not restricted to the Roku account
 - You don't have to deal with running of the minuscule registry space
 - Don't have to deal with memory errors in the registry.
 
@@ -38,12 +38,11 @@ Approaches I tried:
 
 - RoRegistry approach (similar to how Bookmarks are implemented)
 
-- Updating the feed in real time on watchlist (potentially dangerous/ not viable- since every user will need a separate feed maintained)
+- Updating the feed in real-time on the watchlist (potentially dangerous/ not viable- since every user will need a separate feed maintained)
 
-- Textfile approach- WriteAscii function doesn't seem to work, and needs to write entire file again according to docs
+- Textfile approach- WriteAscii function doesn't seem to work and needs to write entire file again according to docs
 
-Approaches I tried:
-I tried using RoRegistry, to limited effect. The problem is it doesn't behave very well, and seems to interfere with the bookmarking interface (
+Note: RoRegistry also seems to interfere with bookmarks (Video Bookmarks aren't saved to Registry properly sometimes) 
 
 ### 4. Video Previews on Thumbnail focus
 
