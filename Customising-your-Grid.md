@@ -14,9 +14,9 @@ The style can be `standard`,`hero` or `zoom`. Feel free to try out all options b
 The poster shapes can be changed to `4x3`,`16x9`,`Square`,`Portrait`.
 
 
-You can change the order of media items by changing the order of media items in the feeds, as outlined in a [separate page](https://github.com/Keepingshtum/CP2/wiki/Using-this-repository---Customising-this-channel#part-one-customising-the-feed)
+You can **change the order of media items** by changing the order of media items in the feeds, as outlined in a [separate page](https://github.com/Keepingshtum/CP2/wiki/Using-this-repository---Customising-this-channel#part-one-customising-the-feed)
 
-To change the order in which categories show up, you will have to move around some loops.
+To **change the order in which categories show up**, you will have to move around some loops.
 
 Head over the CHRoot.brs and notice the following loops:
 
