@@ -41,7 +41,7 @@ Essentially, we have 2 rectangles behind a background image which could be blank
 
 The tags are self explanatory, but take note of the special hexcodes: it's RRGGBBAA, instead of the usual RRGGBB hex codes one might be used to.
 
-components/SGDEX/Views/VideoView/EndcardView/EndcardView.brs
+in components/SGDEX/Views/VideoView/EndcardView/EndcardView.brs:
 
 `    m.top.posterShape = "16x9"`
 
