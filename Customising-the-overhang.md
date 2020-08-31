@@ -1,7 +1,5 @@
 There's a few things that can be tweaked. 
 
-# 1: The Logo
-
 This one's the obvious option: you want to modify logo.png.
 
 This will be used for the Overhang logo that shows on the top left in the channel home.
