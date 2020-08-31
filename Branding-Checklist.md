@@ -6,6 +6,10 @@ You will have to update the "title=CC-GSOC20" field to whatever you want to name
 
 # The Channel images
 
+- endcardbg.jpg
+
+This is used for customising the endcard layout.
+
 - bar.9.png
 
 This is used for customising the progress bar skin on the Video Player Screen.
