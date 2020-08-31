@@ -69,3 +69,7 @@ Possible Approach:
 Note from the Dev: lower-power Roku devices do not like a video node with any part of its frame offscreen. Our original implementation of this had letterboxed preview videos that would require us to shift the video player up to delete the top, black bar. That was a bust. Our video production folks had to recut all of the preview videos to put all of the black bits at the bottom of the video so we could pin the edges of the Video object to the edges of the screen.
 
 Personal Note: It's doable, but it's a massive rework of how the existing CHannel works. This would call for a large section of the Gridview to be rewritten as one needs to implement the video preview logic (This means calling a mini Media view), creating the relevant events and listeners, and a bunch of other hidden tasks besides. Attempt with caution!
+
+### 5. Unit testing
+
+Why it wasn't done: Roku has come up with a static testing tool which evaluates your channel automatically- removing the need for a lot of tests. So, I prioritised time elsewhere instead of implementing in-house testing for now. For a larger channel, it might be worthwhile to have internal tests to understand what's going wrong a bit better.
