@@ -120,11 +120,12 @@ The channel content and descriptions ([how?](https://github.com/Keepingshtum/CP2
 
 The channel icons/ overhang ([how?](https://github.com/Keepingshtum/CP2/wiki/Using-this-repository---Customising-this-channel/#part-two-configuring-channel-logos-and-theming))
 
-The order of how content shows up (coming soon)
+The endcard UI ([how?](https://github.com/Keepingshtum/CP2/wiki/Customising-endcards))
 
-The layout of some elements on the details screen. (how? Coming soon)
+The layout of some elements on the details screen. ([how?](https://github.com/Keepingshtum/CP2/wiki/Customising-the-Details-View-Elements))
 
-The layout of some overhang elements. (how? coming soon)
+The layout of some overhang elements. ([how?](https://github.com/Keepingshtum/CP2/wiki/Customising-the-overhang))
+
 
 ### Additional Customisation that needs a bit of tinkering with code
 
