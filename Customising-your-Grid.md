@@ -119,3 +119,5 @@ What you want to do, is cut/paste this entire loop over/under The other loops. S
        `end if`
 
     `end for`
+
+You can apply this logic for all such loops.
