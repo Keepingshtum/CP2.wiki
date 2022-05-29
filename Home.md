@@ -1,6 +1,6 @@
 ## Welcome to the wiki!
 
-Here you'll find some information about how to better use this channel. This wiki is currently under construction!
+Here you'll find some information about how to better use this channel.
 
 ## QuickStart Guide: Read these links first to get a good idea of how to use this repo!
 
